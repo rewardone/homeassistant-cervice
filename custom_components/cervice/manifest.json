@@ -1,0 +1,10 @@
+{
+    "domain": "cervice",
+    "name": "Build Equinox - CERV-ICE",
+    "codeowners": ["@rewardone"],
+    "config_flow": true,
+    "integration_type": "hub",
+    "iot_class": "cloud_polling",
+    "loggers": ["custom_components.cervice","cervice"],
+    "requirements": []
+  }

@@ -1,0 +1,137 @@
+{
+    "config": {
+        "flow_title": "Add CERV-ICE Account",
+        "step": {
+            "user": {
+                "title": "CERV-ICE account signin",
+                "description": "Sign into your CERV-ICE account to access your devices.",
+                "data": {
+                    "username": "Username",
+                    "password": "Password"
+                },
+                "data_description": {
+                    "username": "CERV-ICE email address.",
+                    "password": "CERV-ICE account password.",
+                    "update_interval": "Data update interval in seconds."
+                }
+            },
+            "reauth": {
+                "data": {
+                    "username": "Username",
+                    "password": "Password"
+                }
+            }
+        },
+        "error": {
+            "cannot_connect": "Unable to connect.",
+            "invalid_auth": "Invalid authentication credentials.",
+            "must_be_email": "The username field must be an email address.",
+            "unknown": "Something unknown happened."
+        },
+        "abort": {
+            "already_configured": "Account already set up!",
+            "cannot_connect": "Unable to connect.",
+            "reauth_successful": "Reauth successful.",
+            "unknown": "Something unknown happened."
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "title": "Manage options",
+                "description": "Manage or change settings.",
+                "data": {
+                    "update_interval": "Update interval in seconds"
+                },
+                "data_description": {
+                    "update_interval": "Data update interval in seconds."
+                }
+            }
+        },
+        "error": {
+            "invalid": "Not supported"
+        }
+    },
+    "services": {
+        "trigger_vent": {
+            "name": "Trigger Manual Ventilation",
+            "description": "Triggers manual ventilation for a specified time period in minutes (15/30/45/60/75/90/105/120).",
+            "fields": {
+                "entity_id": {
+                    "name": "Entity",
+                    "description": "CERV on which to trigger the ventilation."
+                },
+                "vent_time": {
+                    "name": "Time",
+                    "description": "Minutes for which to run the ventilation."
+                }
+            }
+        },
+        "co2_max": {
+            "name": "Set CO2 Max",
+            "description": "Set the threshold for CO2. Crossing this threshold will trigger ventilation.",
+            "fields": {
+                "entity_id": {
+                    "name": "Entity",
+                    "description": "CERV on which to set the max CO2."
+                },
+                "co2_max": {
+                    "name": "CO2",
+                    "description": "Threshold for CO2."
+                }
+            }
+        },
+        "co2_control": {
+            "name": "Set CO2 Control",
+            "description": "Set whether crossing the CO2 threshold will trigger ventilation.",
+            "fields": {
+                "entity_id": {
+                    "name": "Entity",
+                    "description": "CERV on which to set the CO2 control."
+                },
+                "co2_control": {
+                    "name": "CO2 Control",
+                    "description": "Crossing the CO2 threshold will trigger ventilation."
+                }
+            }
+        },
+        "voc_max": {
+            "name": "Set VOC Max",
+            "description": "Set the threshold for VOC. Crossing this threshold will trigger ventilation.",
+            "fields": {
+                "entity_id": {
+                    "name": "Entity",
+                    "description": "CERV on which to set the max VOC."
+                },
+                "voc_max": {
+                    "name": "VOC",
+                    "description": "Threshold for VOC."
+                }
+            }
+        },
+        "voc_control": {
+            "name": "Set VOC Control",
+            "description": "Set whether crossing the VOC threshold will trigger ventilation.",
+            "fields": {
+                "entity_id": {
+                    "name": "Entity",
+                    "description": "CERV on which to set the VOC control."
+                },
+                "voc_control": {
+                    "name": "VOC Control",
+                    "description": "Crossing the VOC threshold will trigger ventilation."
+                }
+            }
+        },
+        "clear_schedule_hold": {
+            "name": "Clear Schedule Hold",
+            "description": "When selecting a preset mode from the climate entity, a schedule hold is placed. This service can cancel the hold and resume the unit's schedule.",
+            "fields": {
+                "entity_id": {
+                    "name": "Entity",
+                    "description": "CERV on which to set the VOC control."
+                }
+            }
+        }
+    }
+}

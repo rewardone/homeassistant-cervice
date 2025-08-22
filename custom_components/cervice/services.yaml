@@ -1,0 +1,93 @@
+trigger_vent:
+  fields:
+    entity_id:
+      required: true
+      selector:
+        entity:
+          integration: cervice
+          domain: climate
+    vent_time:
+      required: true
+      selector:
+        number:
+          min: 0
+          max: 120
+          step: 15
+          unit_of_measurement: "m"
+
+co2_max:
+  fields:
+    entity_id:
+      required: true
+      selector:
+        entity:
+          integration: cervice
+          domain: climate
+    co2_max:
+      required: true
+      example: "800"
+      selector:
+        number:
+          min: 600
+          max: 2000
+          step: 50
+          unit_of_measurement: "ppm"
+
+co2_control:
+  fields:
+    entity_id:
+      required: true
+      selector:
+        entity:
+          integration: cervice
+          domain: climate
+    co2_control:
+      required: true
+      selector:
+        select:
+          options:
+            - "on"
+            - "off"
+
+voc_max:
+  fields:
+    entity_id:
+      required: true
+      selector:
+        entity:
+          integration: cervice
+          domain: climate
+    voc_max:
+      required: true
+      example: "800"
+      selector:
+        number:
+          min: 600
+          max: 2000
+          step: 50
+          unit_of_measurement: "ppm"
+
+voc_control:
+  fields:
+    entity_id:
+      required: true
+      selector:
+        entity:
+          integration: cervice
+          domain: climate
+    voc_control:
+      required: true
+      selector:
+        select:
+          options:
+            - "on"
+            - "off"
+
+clear_schedule_hold:
+  fields:
+    entity_id:
+      required: true
+      selector:
+        entity:
+          integration: cervice
+          domain: climate
